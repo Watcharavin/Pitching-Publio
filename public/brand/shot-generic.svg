@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <rect width="1200" height="700" fill="#f3f3f5"/>
+  <!-- post card -->
+  <rect x="330" y="40" width="540" height="620" rx="20" fill="#ffffff" stroke="#e3e3e8" stroke-width="2"/>
+  <!-- header -->
+  <circle cx="380" cy="92" r="22" fill="#d4d4d9"/>
+  <rect x="414" y="80" width="150" height="13" rx="6" fill="#cdcdd3"/>
+  <rect x="414" y="100" width="96" height="10" rx="5" fill="#e1e1e6"/>
+  <circle cx="828" cy="92" r="4" fill="#c2c2c8"/><circle cx="812" cy="92" r="4" fill="#c2c2c8"/><circle cx="844" cy="92" r="4" fill="#c2c2c8"/>
+  <!-- media: dull striped placeholder -->
+  <defs>
+    <pattern id="str" width="22" height="22" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#dddde2"/><rect width="11" height="22" fill="#d3d3d9"/>
+    </pattern>
+  </defs>
+  <rect x="350" y="138" width="500" height="320" fill="url(#str)"/>
+  <circle cx="600" cy="298" r="44" fill="#cfcfd5"/>
+  <path d="M582 312l18-22 18 22z" fill="#bcbcc3"/>
+  <!-- caption lines (gray, generic) -->
+  <rect x="350" y="486" width="430" height="14" rx="7" fill="#d0d0d6"/>
+  <rect x="350" y="512" width="360" height="12" rx="6" fill="#dcdce1"/>
+  <rect x="350" y="534" width="300" height="12" rx="6" fill="#dcdce1"/>
+  <!-- generic gray hashtags -->
+  <rect x="350" y="566" width="70" height="22" rx="11" fill="#e6e6ea"/>
+  <rect x="430" y="566" width="90" height="22" rx="11" fill="#e6e6ea"/>
+  <rect x="530" y="566" width="60" height="22" rx="11" fill="#e6e6ea"/>
+  <!-- footer icons -->
+  <rect x="350" y="612" width="26" height="26" rx="7" fill="#e1e1e6"/>
+  <rect x="388" y="612" width="26" height="26" rx="7" fill="#e1e1e6"/>
+  <rect x="426" y="612" width="26" height="26" rx="7" fill="#e1e1e6"/>
+</svg>

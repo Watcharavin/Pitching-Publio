@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDEBFF"/><stop offset="1" stop-color="#F5F6FA"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366FF"/><stop offset="1" stop-color="#00B4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <!-- post card -->
+  <rect x="330" y="34" width="540" height="632" rx="22" fill="#ffffff" stroke="#e7e5ff" stroke-width="2"/>
+  <!-- header: brand identity -->
+  <circle cx="382" cy="88" r="23" fill="#6366FF"/>
+  <path d="M372 99V77h11a6 6 0 0 1 0 12h-5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="418" y="76" width="160" height="14" rx="7" fill="#0F0F2D"/>
+  <circle cx="590" cy="83" r="7" fill="#00B4FF"/><path d="M587 83l2 2 4-4" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <rect x="418" y="98" width="104" height="10" rx="5" fill="#9b9bc9"/>
+  <!-- approved chip -->
+  <rect x="700" y="74" width="128" height="30" rx="15" fill="#E4FBF5" stroke="#2DD4BF" stroke-width="1.5"/>
+  <circle cx="720" cy="89" r="7" fill="#2DD4BF"/><path d="M717 89l2 2 4-4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <rect x="734" y="84" width="80" height="10" rx="5" fill="#2DD4BF"/>
+  <!-- media: branded hero -->
+  <rect x="350" y="132" width="500" height="324" rx="14" fill="url(#hero)"/>
+  <circle cx="742" cy="214" r="46" fill="#FFB347" opacity="0.92"/>
+  <path d="M388 432l118-150 86 110 60-66 112 106z" fill="#fff" opacity="0.22"/>
+  <path d="M388 432l118-150 86 110 60-66 112 106z" fill="none" stroke="#fff" stroke-width="3" opacity="0.5"/>
+  <!-- product chip on hero -->
+  <rect x="372" y="386" width="190" height="48" rx="12" fill="#ffffff" opacity="0.95"/>
+  <rect x="386" y="398" width="24" height="24" rx="6" fill="#6366FF"/>
+  <rect x="420" y="400" width="120" height="9" rx="4" fill="#0F0F2D"/>
+  <rect x="420" y="415" width="80" height="8" rx="4" fill="#b9b9d6"/>
+  <!-- caption: on-brand, ink -->
+  <rect x="350" y="486" width="450" height="16" rx="8" fill="#0F0F2D"/>
+  <rect x="350" y="514" width="380" height="12" rx="6" fill="#5b5b86"/>
+  <rect x="350" y="536" width="320" height="12" rx="6" fill="#5b5b86"/>
+  <!-- brand-colored hashtags -->
+  <rect x="350" y="568" width="86" height="24" rx="12" fill="#EDEBFF"/><rect x="364" y="576" width="58" height="8" rx="4" fill="#6366FF"/>
+  <rect x="448" y="568" width="78" height="24" rx="12" fill="#E5F6FF"/><rect x="462" y="576" width="50" height="8" rx="4" fill="#00B4FF"/>
+  <rect x="538" y="568" width="70" height="24" rx="12" fill="#E4FBF5"/><rect x="552" y="576" width="42" height="8" rx="4" fill="#2DD4BF"/>
+  <!-- footer icons (brand) -->
+  <path d="M356 632a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 6-14 14-14 14s-14-8-14-14z" fill="#FF6B8A"/>
+  <rect x="398" y="624" width="26" height="26" rx="7" fill="#EDEBFF"/>
+  <rect x="436" y="624" width="26" height="26" rx="7" fill="#EDEBFF"/>
+</svg>
